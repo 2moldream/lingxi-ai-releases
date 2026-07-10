@@ -104,8 +104,8 @@ xattr -dr com.apple.quarantine /Applications/Minutes.app
 实时字幕引擎另可选「系统」或「Qwen3 流式识别（中文更准）」。
 
 <div align="center">
-<img src="assets/settings.png" width="640" alt="设置窗口：左侧分栏 + 转录/纪要/模板/授权/更新，右侧内容区">
-<br><sub>设置窗口：左侧分栏（通用 / 转录 / 纪要总结 / 纪要模板 / 授权 / 关于与更新）+ 右侧配置</sub>
+<img src="assets/settings-transcribe.png" width="680" alt="设置 - 转录：转录引擎与实时字幕引擎，单选切换">
+<br><sub>设置 · 转录：离线转录引擎（系统 / SenseVoice / Qwen3 ASR）与实时字幕引擎，随选随用</sub>
 </div>
 
 ### 会议纪要（设置 → 会议纪要总结）
@@ -115,6 +115,11 @@ xattr -dr com.apple.quarantine /Applications/Minutes.app
 - **关闭** —— 只保留转录，不生成纪要
 
 **纪要模板**可在设置里增删改，总结时 AI 从你的模板集里按会议内容自动匹配最合适的一个。
+
+<div align="center">
+<img src="assets/settings-summary-api.png" width="680" alt="设置 - 会议纪要总结：接入方式、API 供应商、云端矫正开关">
+<br><sub>设置 · 会议纪要总结：选接入方式（本机/远程 Codex · LLM API · 关闭），可选云端矫正转录</sub>
+</div>
 
 ### 自动录音（设置 → 通用）
 检测到会议自动开录、散会自动停并总结。支持腾讯会议 / 钉钉 / 飞书 / 企微。
