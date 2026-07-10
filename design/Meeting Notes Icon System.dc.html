@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0b0b0d;font-family:'Space Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  a{color:#9aa3b2;text-decoration:none;transition:color .15s}
+  a:hover{color:#e6e9ee}
+  [data-animate="off"] *{animation:none !important}
+  @keyframes eqbar{0%,100%{transform:scaleY(.28)}50%{transform:scaleY(1)}}
+  @keyframes pulsering{0%{transform:scale(.45);opacity:.55}100%{transform:scale(1.55);opacity:0}}
+  @keyframes recbreath{0%,100%{transform:scale(1)}50%{transform:scale(.82)}}
+  @keyframes softbreath{0%,100%{opacity:1}50%{opacity:.4}}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @keyframes drawcheck{0%{stroke-dashoffset:34}32%,100%{stroke-dashoffset:0}}
+  @keyframes shakebadge{0%,14%,100%{transform:translateX(0)}3%,9%{transform:translateX(-2px)}6%,12%{transform:translateX(2px)}}
+  @keyframes keyfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+  @keyframes discpop{0%{transform:scale(.6);opacity:0}18%{opacity:1}40%{transform:scale(1)}100%{transform:scale(1)}}
+  @keyframes twinkle{0%,100%{transform:scale(.6);opacity:.2}45%{transform:scale(1);opacity:1}}
+</style>
+</helmet>
+<div style="min-height:100vh;background:{{ pageBg }};color:{{ pageFg }};padding:72px 56px 96px;" data-animate="{{ animate }}">
+  <div style="max-width:1160px;margin:0 auto;">
+
+    <header style="margin-bottom:76px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.32em;color:#7d838f;margin-bottom:18px;">MEETING&nbsp;NOTES · LOCAL AI · ICON SYSTEM</div>
+      <h1 style="font-size:52px;font-weight:600;letter-spacing:-.02em;line-height:1.02;max-width:720px;">会议纪要 — 图标系统</h1>
+      <p style="margin-top:20px;font-size:17px;line-height:1.6;color:#8b909b;max-width:560px;">以声波为核心隐喻的一套图标语言。中性灰阶、科技质感，覆盖 App 主图标的 3 个方向与录音流程的 7 个状态。</p>
+      <nav style="margin-top:26px;display:flex;gap:22px;font-family:'IBM Plex Mono',monospace;font-size:13px;">
+        <a href="#1a">方向 1a</a><a href="#1b">方向 1b</a><a href="#1c">方向 1c</a><a href="#states">状态图标</a>
+      </nav>
+    </header>
+
+    <!-- APP ICONS -->
+    <section style="margin-bottom:96px;">
+      <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:16px;margin-bottom:40px;">
+        <h2 style="font-size:15px;font-weight:600;letter-spacing:.02em;">APP 主图标</h2>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7d838f;">3 个方向 · macOS squircle · 声波隐喻</span>
+      </div>
+
+      <div style="display:flex;gap:28px;flex-wrap:wrap;">
+
+        <!-- 1a Pulse -->
+        <div id="1a" style="flex:1 1 320px;background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:22px;padding:30px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;background:rgba(255,255,255,.07);color:#c4c8d0;padding:4px 9px;border-radius:6px;">1a</span>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7d838f;">PULSE</span>
+          </div>
+          <div style="display:flex;justify-content:center;margin-bottom:30px;">
+            <div style="width:132px;height:132px;border-radius:22.5%;background:radial-gradient(130% 130% at 28% 16%, #2c2e35 0%, #16171c 46%, #0a0b0e 100%);box-shadow:0 22px 44px -14px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.09);display:flex;align-items:center;justify-content:center;gap:7px;">
+              <div style="width:8px;height:24px;border-radius:5px;background:linear-gradient(180deg,#fff,#9aa1b0);"></div>
+              <div style="width:8px;height:44px;border-radius:5px;background:linear-gradient(180deg,#fff,#9aa1b0);"></div>
+              <div style="width:8px;height:64px;border-radius:5px;background:linear-gradient(180deg,#fff,#9aa1b0);"></div>
+              <div style="width:8px;height:82px;border-radius:5px;background:var(--accent,#828b9c);box-shadow:0 0 18px 1px var(--accent,#828b9c);"></div>
+              <div style="width:8px;height:64px;border-radius:5px;background:linear-gradient(180deg,#fff,#9aa1b0);"></div>
+              <div style="width:8px;height:44px;border-radius:5px;background:linear-gradient(180deg,#fff,#9aa1b0);"></div>
+              <div style="width:8px;height:24px;border-radius:5px;background:linear-gradient(180deg,#fff,#9aa1b0);"></div>
+            </div>
+          </div>
+          <h3 style="font-size:19px;font-weight:600;margin-bottom:8px;">Pulse · 声脉</h3>
+          <p style="font-size:14px;line-height:1.6;color:#8b909b;min-height:66px;">对称的声波柱，中轴一根发光主柱代表"正在被聆听"。最纯粹、辨识度最高，深色底最贴合桌面 Dock。</p>
+          <div style="border-top:1px solid rgba(255,255,255,.07);margin-top:20px;padding-top:20px;display:flex;align-items:flex-end;gap:26px;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="width:64px;height:64px;border-radius:22.5%;background:radial-gradient(130% 130% at 28% 16%,#2c2e35,#0a0b0e);display:flex;align-items:center;justify-content:center;gap:4px;">
+                <div style="width:4px;height:12px;border-radius:3px;background:#c8cdd6;"></div>
+                <div style="width:4px;height:24px;border-radius:3px;background:#c8cdd6;"></div>
+                <div style="width:4px;height:34px;border-radius:3px;background:var(--accent,#828b9c);"></div>
+                <div style="width:4px;height:24px;border-radius:3px;background:#c8cdd6;"></div>
+                <div style="width:4px;height:12px;border-radius:3px;background:#c8cdd6;"></div>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">64</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="width:32px;height:32px;border-radius:22.5%;background:radial-gradient(130% 130% at 28% 16%,#2c2e35,#0a0b0e);display:flex;align-items:center;justify-content:center;gap:2.5px;">
+                <div style="width:2.5px;height:8px;border-radius:2px;background:#c8cdd6;"></div>
+                <div style="width:2.5px;height:16px;border-radius:2px;background:var(--accent,#828b9c);"></div>
+                <div style="width:2.5px;height:8px;border-radius:2px;background:#c8cdd6;"></div>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">32</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="width:16px;height:16px;border-radius:22.5%;background:#1b1c22;display:flex;align-items:center;justify-content:center;gap:1.5px;">
+                <div style="width:1.5px;height:4px;border-radius:1px;background:#c8cdd6;"></div>
+                <div style="width:1.5px;height:8px;border-radius:1px;background:var(--accent,#828b9c);"></div>
+                <div style="width:1.5px;height:4px;border-radius:1px;background:#c8cdd6;"></div>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">16</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1b Transcript -->
+        <div id="1b" style="flex:1 1 320px;background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:22px;padding:30px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;background:rgba(255,255,255,.07);color:#c4c8d0;padding:4px 9px;border-radius:6px;">1b</span>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7d838f;">TRANSCRIPT</span>
+          </div>
+          <div style="display:flex;justify-content:center;margin-bottom:30px;">
+            <div style="width:132px;height:132px;border-radius:22.5%;background:linear-gradient(155deg,#fbfbfc 0%,#d6d9df 58%,#c1c5cd 100%);box-shadow:0 22px 44px -14px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;">
+              <div style="display:flex;align-items:center;gap:5px;">
+                <div style="width:6px;height:16px;border-radius:4px;background:#3a3e46;"></div>
+                <div style="width:6px;height:30px;border-radius:4px;background:#3a3e46;"></div>
+                <div style="width:6px;height:44px;border-radius:4px;background:var(--accent,#5c6472);"></div>
+                <div style="width:6px;height:30px;border-radius:4px;background:#3a3e46;"></div>
+                <div style="width:6px;height:16px;border-radius:4px;background:#3a3e46;"></div>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:6px;align-items:center;">
+                <div style="width:56px;height:5px;border-radius:3px;background:#4a4e57;"></div>
+                <div style="width:64px;height:5px;border-radius:3px;background:#4a4e57;"></div>
+                <div style="width:40px;height:5px;border-radius:3px;background:var(--accent,#5c6472);"></div>
+              </div>
+            </div>
+          </div>
+          <h3 style="font-size:19px;font-weight:600;margin-bottom:8px;">Transcript · 转写</h3>
+          <p style="font-size:14px;line-height:1.6;color:#8b909b;min-height:66px;">声波在上、纪要文本在下，直接讲清"语音 → 结构化纪要"的产品价值。银质浅底更亲和，适合品牌与官网。</p>
+          <div style="border-top:1px solid rgba(255,255,255,.07);margin-top:20px;padding-top:20px;display:flex;align-items:flex-end;gap:26px;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="width:64px;height:64px;border-radius:22.5%;background:linear-gradient(155deg,#fbfbfc,#c6cad2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;">
+                <div style="display:flex;align-items:center;gap:3px;"><div style="width:3px;height:9px;border-radius:2px;background:#3a3e46;"></div><div style="width:3px;height:18px;border-radius:2px;background:var(--accent,#5c6472);"></div><div style="width:3px;height:9px;border-radius:2px;background:#3a3e46;"></div></div>
+                <div style="display:flex;flex-direction:column;gap:3px;align-items:center;"><div style="width:26px;height:3px;border-radius:2px;background:#4a4e57;"></div><div style="width:20px;height:3px;border-radius:2px;background:#4a4e57;"></div></div>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">64</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="width:32px;height:32px;border-radius:22.5%;background:linear-gradient(155deg,#fbfbfc,#c6cad2);display:flex;align-items:center;justify-content:center;gap:2.5px;">
+                <div style="width:2.5px;height:8px;border-radius:2px;background:#3a3e46;"></div><div style="width:2.5px;height:16px;border-radius:2px;background:var(--accent,#5c6472);"></div><div style="width:2.5px;height:8px;border-radius:2px;background:#3a3e46;"></div>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">32</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="width:16px;height:16px;border-radius:22.5%;background:linear-gradient(155deg,#fbfbfc,#c6cad2);display:flex;align-items:center;justify-content:center;gap:1.5px;">
+                <div style="width:1.5px;height:4px;border-radius:1px;background:#3a3e46;"></div><div style="width:1.5px;height:8px;border-radius:1px;background:var(--accent,#5c6472);"></div><div style="width:1.5px;height:4px;border-radius:1px;background:#3a3e46;"></div>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">16</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 1c Spark -->
+        <div id="1c" style="flex:1 1 320px;background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:22px;padding:30px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:26px;">
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;background:var(--accent,#828b9c);color:#0b0b0d;padding:4px 9px;border-radius:6px;font-weight:600;">1c · 选定</span>
+            <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7d838f;">SPARK</span>
+          </div>
+          <div style="display:flex;justify-content:center;margin-bottom:30px;">
+            <div style="position:relative;width:132px;height:132px;border-radius:22.5%;background:linear-gradient(155deg,#fbfbfc 0%,#d6d9df 58%,#c1c5cd 100%);box-shadow:0 22px 44px -14px rgba(0,0,0,.4),inset 0 1px 0 rgba(255,255,255,.85);display:flex;align-items:center;justify-content:center;gap:6.5px;">
+              <div style="width:7px;height:22px;border-radius:4px;background:#3a3e46;"></div>
+              <div style="width:7px;height:38px;border-radius:4px;background:#3a3e46;"></div>
+              <div style="width:7px;height:56px;border-radius:4px;background:#3a3e46;"></div>
+              <div style="width:7px;height:72px;border-radius:4px;background:var(--accent,#5c6472);"></div>
+              <div style="width:7px;height:56px;border-radius:4px;background:#3a3e46;"></div>
+              <div style="width:7px;height:38px;border-radius:4px;background:#3a3e46;"></div>
+              <div style="width:7px;height:22px;border-radius:4px;background:#3a3e46;"></div>
+              <svg width="30" height="30" viewBox="0 0 24 24" style="position:absolute;top:20px;right:22px;filter:drop-shadow(0 0 6px rgba(92,100,114,.5));">
+                <path d="M12 1 L13.7 9.1 L22 12 L13.7 14.9 L12 23 L10.3 14.9 L2 12 L10.3 9.1 Z" fill="var(--accent,#5c6472)"/>
+              </svg>
+            </div>
+          </div>
+          <h3 style="font-size:19px;font-weight:600;margin-bottom:8px;">Spark · 灵光</h3>
+          <p style="font-size:14px;line-height:1.6;color:#8b909b;min-height:66px;">声波 + AI 星芒，强调"本地智能自动成稿"。星芒作为品牌记忆点，在小尺寸下自动隐去只留声波。</p>
+          <div style="border-top:1px solid rgba(255,255,255,.07);margin-top:20px;padding-top:20px;display:flex;align-items:flex-end;gap:26px;">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="position:relative;width:64px;height:64px;border-radius:22.5%;background:linear-gradient(155deg,#fbfbfc,#c6cad2);display:flex;align-items:center;justify-content:center;gap:3.5px;">
+                <div style="width:3.5px;height:11px;border-radius:3px;background:#3a3e46;"></div><div style="width:3.5px;height:22px;border-radius:3px;background:#3a3e46;"></div><div style="width:3.5px;height:32px;border-radius:3px;background:var(--accent,#5c6472);"></div><div style="width:3.5px;height:22px;border-radius:3px;background:#3a3e46;"></div><div style="width:3.5px;height:11px;border-radius:3px;background:#3a3e46;"></div>
+                <svg width="14" height="14" viewBox="0 0 24 24" style="position:absolute;top:9px;right:9px;"><path d="M12 1 L13.7 9.1 L22 12 L13.7 14.9 L12 23 L10.3 14.9 L2 12 L10.3 9.1 Z" fill="var(--accent,#5c6472)"/></svg>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">64</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="width:32px;height:32px;border-radius:22.5%;background:linear-gradient(155deg,#fbfbfc,#c6cad2);display:flex;align-items:center;justify-content:center;gap:2.5px;">
+                <div style="width:2.5px;height:8px;border-radius:2px;background:#3a3e46;"></div><div style="width:2.5px;height:16px;border-radius:2px;background:var(--accent,#5c6472);"></div><div style="width:2.5px;height:8px;border-radius:2px;background:#3a3e46;"></div>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">32</span>
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:8px;">
+              <div style="width:16px;height:16px;border-radius:22.5%;background:linear-gradient(155deg,#fbfbfc,#c6cad2);display:flex;align-items:center;justify-content:center;gap:1.5px;">
+                <div style="width:1.5px;height:4px;border-radius:1px;background:#3a3e46;"></div><div style="width:1.5px;height:8px;border-radius:1px;background:var(--accent,#5c6472);"></div><div style="width:1.5px;height:4px;border-radius:1px;background:#3a3e46;"></div>
+              </div>
+              <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;">16</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- STATES -->
+    <section id="states">
+      <div style="display:flex;align-items:baseline;gap:16px;border-bottom:1px solid rgba(255,255,255,.08);padding-bottom:16px;margin-bottom:40px;">
+        <h2 style="font-size:15px;font-weight:600;letter-spacing:.02em;">录音状态图标</h2>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#7d838f;">7 态 · 24px 线性 · 动效驱动</span>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;">
+
+        <!-- start -->
+        <div style="background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:26px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;">
+          <div style="position:relative;width:52px;height:52px;display:flex;align-items:center;justify-content:center;">
+            <div style="position:absolute;width:44px;height:44px;border-radius:50%;border:2px solid var(--accent,#828b9c);animation:pulsering 1.9s ease-out infinite;"></div>
+            <div style="position:absolute;width:44px;height:44px;border-radius:50%;border:2px solid var(--accent,#828b9c);animation:pulsering 1.9s ease-out infinite .95s;"></div>
+            <div style="width:18px;height:18px;border-radius:50%;background:var(--accent,#828b9c);box-shadow:0 0 12px var(--accent,#828b9c);animation:recbreath 1.9s ease-in-out infinite;"></div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:14px;font-weight:600;">开始录音</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;margin-top:3px;">recording</div>
+          </div>
+        </div>
+
+        <!-- pause -->
+        <div style="background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:26px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;">
+          <div style="width:52px;height:52px;display:flex;align-items:center;justify-content:center;gap:7px;animation:softbreath 2s ease-in-out infinite;">
+            <div style="width:7px;height:26px;border-radius:4px;background:#c2c7d0;"></div>
+            <div style="width:7px;height:26px;border-radius:4px;background:#c2c7d0;"></div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:14px;font-weight:600;">暂停录音</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;margin-top:3px;">paused</div>
+          </div>
+        </div>
+
+        <!-- stop -->
+        <div style="background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:26px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;">
+          <div style="width:52px;height:52px;display:flex;align-items:center;justify-content:center;">
+            <div style="width:24px;height:24px;border-radius:6px;background:#c2c7d0;"></div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:14px;font-weight:600;">停止 / 结束</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;margin-top:3px;">stop</div>
+          </div>
+        </div>
+
+        <!-- summarizing -->
+        <div style="background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:26px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;">
+          <div style="position:relative;width:52px;height:52px;display:flex;align-items:center;justify-content:center;gap:4px;">
+            <div style="position:absolute;width:50px;height:50px;border-radius:50%;border:2px dashed rgba(130,139,156,.5);animation:spin 3.4s linear infinite;"></div>
+            <div style="width:4px;height:14px;border-radius:3px;background:var(--accent,#828b9c);transform-origin:center;animation:eqbar .9s ease-in-out infinite;"></div>
+            <div style="width:4px;height:22px;border-radius:3px;background:var(--accent,#828b9c);transform-origin:center;animation:eqbar .9s ease-in-out infinite .18s;"></div>
+            <div style="width:4px;height:28px;border-radius:3px;background:var(--accent,#828b9c);transform-origin:center;animation:eqbar .9s ease-in-out infinite .36s;"></div>
+            <div style="width:4px;height:22px;border-radius:3px;background:var(--accent,#828b9c);transform-origin:center;animation:eqbar .9s ease-in-out infinite .1s;"></div>
+            <div style="width:4px;height:14px;border-radius:3px;background:var(--accent,#828b9c);transform-origin:center;animation:eqbar .9s ease-in-out infinite .28s;"></div>
+            <svg width="13" height="13" viewBox="0 0 24 24" style="position:absolute;top:6px;right:6px;filter:drop-shadow(0 0 6px var(--accent,#828b9c));animation:softbreath 1.5s ease-in-out infinite;"><path d="M12 1 L13.7 9.1 L22 12 L13.7 14.9 L12 23 L10.3 14.9 L2 12 L10.3 9.1 Z" fill="var(--accent,#828b9c)"/></svg>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:14px;font-weight:600;">总结中</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;margin-top:3px;">summarizing</div>
+          </div>
+        </div>
+
+        <!-- done -->
+        <div style="background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:26px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;">
+          <div style="position:relative;width:52px;height:52px;display:flex;align-items:center;justify-content:center;">
+            <div style="width:40px;height:40px;border-radius:50%;background:var(--accent,#828b9c);display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px -4px var(--accent,#828b9c);transform-origin:center;animation:discpop 3s ease-in-out infinite;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M6 12.4 L10.2 16.6 L18 8" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="34" style="animation:drawcheck 3s ease-in-out infinite;"></path>
+              </svg>
+            </div>
+            <svg width="13" height="13" viewBox="0 0 24 24" style="position:absolute;top:0;right:1px;transform-origin:center;animation:twinkle 2.4s ease-in-out infinite;"><path d="M12 1 L13.7 9.1 L22 12 L13.7 14.9 L12 23 L10.3 14.9 L2 12 L10.3 9.1 Z" fill="var(--accent,#828b9c)"/></svg>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:14px;font-weight:600;">总结完成</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;margin-top:3px;">done</div>
+          </div>
+        </div>
+
+        <!-- mic permission -->
+        <div style="background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:26px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;">
+          <div style="position:relative;width:52px;height:52px;display:flex;align-items:center;justify-content:center;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#c2c7d0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="2.5" width="6" height="11" rx="3"></rect>
+              <path d="M5.5 11 a6.5 6.5 0 0 0 13 0"></path>
+              <line x1="12" y1="17.5" x2="12" y2="21"></line>
+            </svg>
+            <div style="position:absolute;right:8px;bottom:8px;width:20px;height:20px;border-radius:50%;background:#121318;display:flex;align-items:center;justify-content:center;animation:keyfloat 2.4s ease-in-out infinite;">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--accent,#828b9c)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="11" width="14" height="9" rx="2"></rect>
+                <path d="M8 11 V8 a4 4 0 0 1 8 0 v3"></path>
+              </svg>
+            </div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:14px;font-weight:600;">麦克风权限</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;margin-top:3px;">permission</div>
+          </div>
+        </div>
+
+        <!-- error -->
+        <div style="background:#121318;border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:26px 20px;display:flex;flex-direction:column;align-items:center;gap:18px;">
+          <div style="position:relative;width:52px;height:52px;display:flex;align-items:center;justify-content:center;animation:shakebadge 2.6s ease-in-out infinite;">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#c2c7d0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="2.5" width="6" height="11" rx="3"></rect>
+              <path d="M5.5 11 a6.5 6.5 0 0 0 13 0"></path>
+              <line x1="12" y1="17.5" x2="12" y2="21"></line>
+            </svg>
+            <div style="position:absolute;right:6px;bottom:6px;width:20px;height:20px;border-radius:50%;background:#121318;display:flex;align-items:center;justify-content:center;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c76b62" stroke-width="2.4" stroke-linecap="round">
+                <circle cx="12" cy="12" r="9" stroke-width="1.8"></circle>
+                <line x1="12" y1="7.5" x2="12" y2="13"></line>
+                <circle cx="12" cy="16.6" r="0.4" fill="#c76b62"></circle>
+              </svg>
+            </div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:14px;font-weight:600;">录音失败</div>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#7d838f;margin-top:3px;">error</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <footer style="margin-top:80px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);font-family:'IBM Plex Mono',monospace;font-size:12px;color:#6d727d;line-height:1.7;">
+      提示 · 用右上角 Tweaks 切换主强调色 / 深浅主题 / 关停动效。状态图标默认沿用所选主图标方向的声波语言。
+    </footer>
+
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;$preview&quot;: { &quot;width&quot;: 1200, &quot;height&quot;: 980 },
+  &quot;accent&quot;: { &quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#828b9c&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#828b9c&quot;, &quot;#9aa3b2&quot;, &quot;#7c8aa0&quot;, &quot;#6b7280&quot;] },
+  &quot;theme&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;dark&quot;, &quot;light&quot;], &quot;default&quot;: &quot;dark&quot;, &quot;tsType&quot;: &quot;string&quot; },
+  &quot;animate&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot; }
+}">
+class Component extends DCLogic {
+  renderVals() {
+    const accent = this.props.accent ?? '#828b9c';
+    const theme = this.props.theme ?? 'dark';
+    const animate = (this.props.animate ?? true) ? 'on' : 'off';
+    const pageBg = theme === 'light' ? '#ececed' : '#0b0b0d';
+    const pageFg = theme === 'light' ? '#17181b' : '#e9e9ec';
+    return { accent, animate, pageBg, pageFg };
+  }
+}
+</script>
+</body>
+</html>

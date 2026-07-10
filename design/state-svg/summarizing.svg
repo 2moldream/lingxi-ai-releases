@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="52" height="52">
+
+<circle cx="26" cy="26" r="24" fill="none" stroke="rgba(130,139,156,.5)" stroke-width="2" stroke-dasharray="4 4" style="animation:spin 3.4s linear infinite"></circle>
+<rect x="8" y="19" width="4" height="14" rx="2" fill="#5c6472" style="animation:eq .9s ease-in-out infinite"></rect>
+<rect x="16" y="15" width="4" height="22" rx="2" fill="#5c6472" style="animation:eq .9s ease-in-out infinite .18s"></rect>
+<rect x="24" y="12" width="4" height="28" rx="2" fill="#5c6472" style="animation:eq .9s ease-in-out infinite .36s"></rect>
+<rect x="32" y="15" width="4" height="22" rx="2" fill="#5c6472" style="animation:eq .9s ease-in-out infinite .1s"></rect>
+<rect x="40" y="19" width="4" height="14" rx="2" fill="#5c6472" style="animation:eq .9s ease-in-out infinite .28s"></rect>
+<g transform="translate(33,5) scale(.55)" style="animation:soft 1.5s ease-in-out infinite"><path d="M12 1 L13.7 9.1 L22 12 L13.7 14.9 L12 23 L10.3 14.9 L2 12 L10.3 9.1 Z" fill="#5c6472"></path></g>
+</svg>

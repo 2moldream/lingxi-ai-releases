@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" width="52" height="52">
+
+<circle cx="26" cy="26" r="22" fill="none" stroke="#5c6472" stroke-width="2" style="animation:ring 1.9s ease-out infinite"></circle>
+<circle cx="26" cy="26" r="22" fill="none" stroke="#5c6472" stroke-width="2" style="animation:ring 1.9s ease-out infinite .95s"></circle>
+<circle cx="26" cy="26" r="9" fill="#5c6472" style="animation:breath 1.9s ease-in-out infinite"></circle>
+</svg>
