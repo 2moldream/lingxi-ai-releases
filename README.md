@@ -18,6 +18,11 @@ macOS 26+ · Apple Silicon（M 系列芯片）
 
 适合：腾讯会议 / 钉钉 / 飞书 / 企业微信等线上会议，也适合面对面讨论。
 
+<div align="center">
+<img src="assets/app-overview.png" width="760" alt="聆析 AI 界面一览：会议列表、重命名、详情转录、AI 纪要、录音中五个状态">
+<br><sub>菜单栏悬浮窗的五个状态：会议列表 · 重命名/删除 · 详情转录 · AI 纪要 · 录音中</sub>
+</div>
+
 ---
 
 ## 核心特性
@@ -97,6 +102,11 @@ xattr -dr com.apple.quarantine /Applications/Minutes.app
 | Qwen3 ASR 高精度 | 语义纠错最强、峰值 ~2.3GB | 追求最准 |
 
 实时字幕引擎另可选「系统」或「Qwen3 流式识别（中文更准）」。
+
+<div align="center">
+<img src="assets/settings.png" width="640" alt="设置窗口：左侧分栏 + 转录/纪要/模板/授权/更新，右侧内容区">
+<br><sub>设置窗口：左侧分栏（通用 / 转录 / 纪要总结 / 纪要模板 / 授权 / 关于与更新）+ 右侧配置</sub>
+</div>
 
 ### 会议纪要（设置 → 会议纪要总结）
 - **本机 Codex CLI** —— 用你本机的 codex 生成，全程离线
